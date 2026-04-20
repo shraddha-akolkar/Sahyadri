@@ -5,7 +5,7 @@ const Banner = () => {
   return (
     <section className='section-space side-space banner-main'>
       <div className='banner'>
-        <h1>Welcome To 
+        <h1 className='section-title'>Welcome To 
           <span> Sahyadri </span>
            Neurology Care</h1>
            <p>Holistic Approach To Neurology Care.</p>
