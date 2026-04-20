@@ -2,7 +2,8 @@
     background-color: var(--blue-color);
 }
 
-.banner{
-    background-color: aqua;
+.banner-main{
+    background-image: url("../../assets/images/banner.webp");
+   
     
 }

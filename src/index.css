@@ -7,6 +7,8 @@
 :root{
 --blue-color: #1581b9;
 --red: #c2202d;
+--black: #242424;
+
 }
 
 @font-face {
@@ -78,4 +80,10 @@ font-weight: 600;
 
 p{
   font-size: 15px;
+  color: #242424;
+}
+
+
+span{
+  color: #1581b9;
 }

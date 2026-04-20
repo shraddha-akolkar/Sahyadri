@@ -3,9 +3,16 @@ import "./Banner.css";
 
 const Banner = () => {
   return (
-    <div className='banner section-title section-space side-space'>
-      bannwrr
-    </div>
+    <section className='section-space side-space banner-main'>
+      <div className='banner'>
+        <h1>Welcome To 
+          <span> Sahyadri </span>
+           Neurology Care</h1>
+           <p>Holistic Approach To Neurology Care.</p>
+           <button>Connect with Our Specialistts</button>
+      </div>
+    
+    </section>
   )
 }
 
